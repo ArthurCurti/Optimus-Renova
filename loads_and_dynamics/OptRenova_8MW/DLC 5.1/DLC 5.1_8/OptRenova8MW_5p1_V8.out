@@ -1,5 +1,5 @@
 
-Predictions were generated on 28-Nov-2026 at 17:26:05 using OpenFAST, compiled on Jun 13 2025 at 13:19:07 as a 64-bit application using single precision at commit v4.0.5
+Predictions were generated on 28-Nov-2026 at 18:09:19 using OpenFAST, compiled on Jun 13 2025 at 13:19:07 as a 64-bit application using single precision at commit v4.0.5
  linked with  NWTC Subroutine Library; ElastoDyn; InflowWind; AeroDyn; ServoDyn
 
 Description from the FAST input file: OPTIMUS Renova 8MW HS-Flenburg WS 2026/2027
