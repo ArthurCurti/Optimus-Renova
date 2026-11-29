@@ -2,10 +2,10 @@
 HS Flensburg WS2025 - Optimus Syria 5.0 MW Wind Turbine (Onshore)
 ---------------------- TOWER PARAMETERS ----------------------------------------
 11   NTwInpSt        - Number of input stations to specify tower geometry
-1   TwrFADmp(1)     - Tower 1st fore-aft mode structural damping ratio (%)
-1   TwrFADmp(2)     - Tower 2nd fore-aft mode structural damping ratio (%)
-1   TwrSSDmp(1)     - Tower 1st side-to-side mode structural damping ratio (%)
-1   TwrSSDmp(2)     - Tower 2nd side-to-side mode structural damping ratio (%)
+1.4   TwrFADmp(1)     - Tower 1st fore-aft mode structural damping ratio (%)
+1.4   TwrFADmp(2)     - Tower 2nd fore-aft mode structural damping ratio (%)
+1.4   TwrSSDmp(1)     - Tower 1st side-to-side mode structural damping ratio (%)
+1.4   TwrSSDmp(2)     - Tower 2nd side-to-side mode structural damping ratio (%)
 ---------------------- TOWER ADJUSTMUNT FACTORS --------------------------------
 1   FAStTunr(1)     - Tower fore-aft modal stiffness tuner, 1st mode (-)
 1   FAStTunr(2)     - Tower fore-aft modal stiffness tuner, 2nd mode (-)
