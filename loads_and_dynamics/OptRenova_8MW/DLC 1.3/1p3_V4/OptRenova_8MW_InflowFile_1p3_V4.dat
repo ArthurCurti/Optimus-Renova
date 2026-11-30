@@ -11,9 +11,9 @@ False                  VelInterpCubic - Use cubic interpolation for velocity in 
 0.0                    WindVyiList   - List of coordinates in the inertial Y direction (m)
 115.0                  WindVziList   - List of coordinates in the inertial Z direction (m)
 ---------------------- PARAMETERS FOR STEADY WIND CONDITIONS ------------------- [used only for WindType = 1]
-24.0                   HWindSpeed    - Horizontal windspeed                            (m/s)
+8.0                   HWindSpeed    - Horizontal windspeed                            (m/s)
 115.0                  RefHt         - Reference height for horizontal wind speed      (m)
-0.2                    PLexp         - Power law exponent                              (-)
+0.13                    PLexp         - Power law exponent                              (-)
 ---------------------- PARAMETERS FOR UNIFORM WIND FILE ------------------------ [used only for WindType = 2]
 "..\Wind\EOG_V12.wnd"  Filename_Uni  - Filename of time series data for uniform wind field.      (-)
 115.0                  RefHt_Uni     - Reference height for horizontal wind speed                (m)
@@ -44,7 +44,7 @@ False                  TowerFile     - Have tower file (.twr) (flag) ignored whe
 99999.9                SigmaFz       - Turbulence standard deviation to calculate scaling from in z direction (m/s)    [ScaleMethod=2]
 ---------------------- MEAN WIND PROFILE PARAMETERS ---------------------------- (added to HAWC-format files)
 99999.9                URef          - Mean u-component wind speed at the reference height (m/s)
-0                      WindProfile   - Wind profile type (0=constant;1=logarithmic,2=power law)
+99999.9             WindProfile   - Wind profile type (0=constant;1=logarithmic,2=power law)
 99999.9                PLExp_Hawc    - Power law exponent (-) (used for PL wind profile type only)
 99999.9                Z0            - Surface roughness length (m) (used for LG wind profile type only)
 99999                  XOffset       - Initial offset in +x direction (shift of wind box) (-)

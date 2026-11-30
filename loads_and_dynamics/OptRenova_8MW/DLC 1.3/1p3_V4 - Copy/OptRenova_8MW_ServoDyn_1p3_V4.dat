@@ -50,13 +50,13 @@ True                   GenTiStp      - Method to stop  the generator {True: time
 8000000.0              HSSBrTqF      - Fully deployed HSS-brake torque (N-m)
 ---------------------- NACELLE-YAW CONTROL -------------------------------------
 5                  YCMode        - Yaw control mode {0: none, 1: simple, 3: user-defined from routine UserYawCont, 4: user-defined from Simulink/Labview, 5: user-defined from Bladed-style DLL} (switch)
-0                  TYCOn         - Time to enable active yaw control (s) [unused when YCMode=0]
-0.0                    YawNeut       - Neutral-yaw position when yaw spring force is zero at this yaw (degrees)
-9.02832E+09        YawSpr        - Nacelle-yaw spring constant (N-m/rad)
-1.916E+07          YawDamp       - Nacelle-yaw damping constant (N-m/(rad/s))
-0                  TYawManS      - Time to start override yaw maneuver and end standard yaw control (s)
-2               YawManRat     - Yaw maneuver rate (in absolute value) (deg/s)
-0.0                NacYawF       - Final yaw angle for override yaw maneuvers (degrees)
+99999.9                  TYCOn         - Time to enable active yaw control (s) [unused when YCMode=0]
+0                    YawNeut       - Neutral-yaw position when yaw spring force is zero at this yaw (degrees)
+99999.9        YawSpr        - Nacelle-yaw spring constant (N-m/rad)
+99999.9          YawDamp       - Nacelle-yaw damping constant (N-m/(rad/s))
+99999.9                  TYawManS      - Time to start override yaw maneuver and end standard yaw control (s)
+99999.9               YawManRat     - Yaw maneuver rate (in absolute value) (deg/s)
+99999.9                NacYawF       - Final yaw angle for override yaw maneuvers (degrees)
 ---------------------- AERODYNAMIC FLOW CONTROL --------------------------------
 0                      AfCmode       - Airfoil control mode {0: none, 1: cosine wave cycle, 4: user-defined from Simulink/Labview, 5: user-defined from Bladed-style DLL} (switch)
 99999.9                AfC_Mean      - Mean level for cosine cycling or steady value (-) [used only with AfCmode==1]
@@ -77,7 +77,7 @@ True                   GenTiStp      - Method to stop  the generator {True: time
 "..\..\ServoData\libdiscon.dll" DLL_FileName - Name/location of the dynamic library {.dll [Windows] or .so [Linux]} in the Bladed-DLL format (-) [used only with Bladed Interface]
 "..\..\ServoData\OptRenova_8MW_DISCON.IN" DLL_InFile - Name of input file sent to the DLL (-) [used only with Bladed Interface]
 "DISCON"               DLL_ProcName  - Name of procedure in DLL to be called (-) [case sensitive; used only with DLL Interface]
-0.05              DLL_DT        - Communication interval for dynamic library (s) (or "default") [used only with Bladed Interface]
+0.01              DLL_DT        - Communication interval for dynamic library (s) (or "default") [used only with Bladed Interface]
 False                  DLL_Ramp      - Whether a linear ramp should be used between DLL_DT time steps [introduces time shift when true] (flag)
 99999.9                BPCutoff      - Cuttoff frequency for low-pass filter on blade pitch from DLL (Hz) [used only with Bladed Interface]
 99999.9                NacYaw_North  - Reference yaw angle of the nacelle when the upwind end points due North (deg) [used only with Bladed Interface]
