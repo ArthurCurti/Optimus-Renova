@@ -1,0 +1,49 @@
+------- ELASTODYN V1.00.* INDIVIDUAL BLADE INPUT FILE ------------------------
+Optimus Renova 82m v4.2 - True Multi-Material Composite Laminate
+---------------------- BLADE PARAMETERS --------------------------------------
+16             NBlInpSt        - Number of blade input stations (-)
+0.750000       BldFlDmp(1)     - Blade flap mode #1 structural damping in percent of critical (%)
+0.750000       BldFlDmp(2)     - Blade flap mode #2 structural damping in percent of critical (%)
+0.650000       BldEdDmp(1)     - Blade edge mode #1 structural damping in percent of critical (%)
+---------------------- BLADE ADJUSTMENT FACTORS ------------------------------
+1.000000       FlStTunr(1)     - Blade flapwise modal stiffness tuner, 1st mode (-)
+1.000000       FlStTunr(2)     - Blade flapwise modal stiffness tuner, 2nd mode (-)
+1.000000       AdjBlMs         - Factor to adjust blade mass density (-)
+1.000000       AdjFlSt         - Factor to adjust blade flap stiffness (-)
+1.000000       AdjEdSt         - Factor to adjust blade edge stiffness (-)
+---------------------- DISTRIBUTED BLADE PROPERTIES --------------------------
+  BlFract      PitchAxis      StrcTwst       BMassDen        FlpStff        EdgStff
+    (-)           (-)          (deg)          (kg/m)         (Nm^2)         (Nm^2)
+  0.000000      0.350000        12.0000       2244.4000     5.165200E+10   5.165200E+10
+  0.020000      0.350000        12.0000       2166.9000     4.998600E+10   4.998600E+10
+  0.039024      0.350000        12.0000       1924.4000     4.365500E+10   4.494600E+10
+  0.075000      0.350000        11.8000       1707.8000     4.635400E+10   5.693800E+10
+  0.120000      0.350000        11.2000        987.2900     3.280800E+10   3.097000E+10
+  0.180000      0.350000         9.2000        712.0700     1.888000E+10   2.269500E+10
+  0.250000      0.350000         7.5000        702.2300     1.314100E+10   2.158800E+10
+  0.350000      0.350000         5.1000        583.5700     6.400200E+09   1.471600E+10
+  0.450000      0.350000         3.2000        437.4100     2.880600E+09   8.288900E+09
+  0.550000      0.350000         1.8000        307.9500     1.282800E+09   4.245500E+09
+  0.650000      0.350000         1.0000        205.0300     5.226800E+08   1.961800E+09
+  0.750000      0.350000        -1.4000        127.3000     1.904800E+08   8.089700E+08
+  0.830000      0.350000        -2.4000         75.1850     6.440000E+07   3.192900E+08
+  0.900000      0.350000        -3.4000         37.7510     1.661000E+07   1.052100E+08
+  0.950000      0.350000        -4.2000         18.5200     3.220400E+06   2.853500E+07
+  1.000000      0.350000        -6.5000          6.8087     2.875600E+05   3.370000E+06
+
+---------------------- BLADE MODE SHAPES -------------------------------------
+   0.0622      BldFl1Sh(2)     - Flap mode 1, coeff of x^2
+   1.7254      BldFl1Sh(3)     -            , coeff of x^3
+  -3.2452      BldFl1Sh(4)     -            , coeff of x^4
+   4.7131      BldFl1Sh(5)     -            , coeff of x^5
+  -2.2555      BldFl1Sh(6)     -            , coeff of x^6
+  -0.5809      BldFl2Sh(2)     - Flap mode 2, coeff of x^2
+   1.2066      BldFl2Sh(3)     -            , coeff of x^3
+ -15.5352      BldFl2Sh(4)     -            , coeff of x^4
+  29.7328      BldFl2Sh(5)     -            , coeff of x^5
+ -13.8233      BldFl2Sh(6)     -            , coeff of x^6
+   0.3627      BldEdgSh(2)     - Edge mode 1, coeff of x^2
+   2.5337      BldEdgSh(3)     -            , coeff of x^3
+  -3.5772      BldEdgSh(4)     -            , coeff of x^4
+   2.3760      BldEdgSh(5)     -            , coeff of x^5
+  -0.6952      BldEdgSh(6)     -            , coeff of x^6

@@ -1,0 +1,56 @@
+============= ELASTODYN V1.00.* INDIVIDUAL TOWER INPUT FILE ====================
+OPTIMUS Renova 8MW HS-Flenburg WS 2026/2027
+---------------------- TOWER PARAMETERS ----------------------------------------
+11   NTwInpSt        - Number of input stations to specify tower geometry
+1.4   TwrFADmp(1)     - Tower 1st fore-aft mode structural damping ratio (%)
+1.4   TwrFADmp(2)     - Tower 2nd fore-aft mode structural damping ratio (%)
+1.4   TwrSSDmp(1)     - Tower 1st side-to-side mode structural damping ratio (%)
+1.4   TwrSSDmp(2)     - Tower 2nd side-to-side mode structural damping ratio (%)
+---------------------- TOWER ADJUSTMUNT FACTORS --------------------------------
+1   FAStTunr(1)     - Tower fore-aft modal stiffness tuner, 1st mode (-)
+1   FAStTunr(2)     - Tower fore-aft modal stiffness tuner, 2nd mode (-)
+1   SSStTunr(1)     - Tower side-to-side stiffness tuner, 1st mode (-)
+1   SSStTunr(2)     - Tower side-to-side stiffness tuner, 2nd mode (-)
+1   AdjTwMa         - Factor to adjust tower mass density (-)
+1   AdjFASt         - Factor to adjust tower fore-aft stiffness (-)
+1   AdjSSSt         - Factor to adjust tower side-to-side stiffness (-)
+---------------------- DISTRIBUTED TOWER PROPERTIES ----------------------------
+  HtFract       TMassDen         TwFAStif       TwSSStif
+   (-)           (kg/m)           (Nm^2)         (Nm^2)
+0.0000000E+00  4.29370820+03  3.3702500E+11  3.3702500E+11  
+1.0000000E-01  5.4219083E+03  6.7653600E+11  6.7653600E+11  
+2.0000000E-01  6.5501084E+03  1.1909000E+12  1.1909000E+12  
+3.0000000E-01  7.4164050E+03  1.7273100E+12  1.7273100E+12  
+4.0000000E-01  6.8279044E+03  1.3485600E+12  1.3485600E+12  
+5.0000000E-01  6.1553323E+03  9.8875100E+11  9.8875100E+11  
+6.0000000E-01  5.4827601E+03  6.9949200E+11  6.9949200E+11  
+7.0000000E-01  4.8101880E+03  4.7307100E+11  4.7307100E+11  
+8.0000000E-01  4.1376159E+03  3.0177800E+11  3.0177800E+11  
+9.0000000E-01  3.4650438E+03  1.7790700E+11  1.7790700E+11  
+1.0000000E+00  2.7924717E+03  9.3747485E+10  9.3747485E+10  
+---------------------- TOWER FORE-AFT MODE SHAPES ------------------------------
+ 2.97619034    TwFAM1Sh(2)     - Mode 1, coefficient of x^2 term
+ -7.21212092   TwFAM1Sh(3)     -       , coefficient of x^3 term
+ 11.60669692   TwFAM1Sh(4)     -       , coefficient of x^4 term
+ -9.02329882   TwFAM1Sh(5)     -       , coefficient of x^5 term
+ 2.65253248    TwFAM1Sh(6)     -       , coefficient of x^6 term
+ -11.94179624  TwFAM2Sh(2)     - Mode 2, coefficient of x^2 term
+ 44.14060905   TwFAM2Sh(3)     -       , coefficient of x^3 term
+ -74.30279563  TwFAM2Sh(4)     -       , coefficient of x^4 term
+ 66.34489557   TwFAM2Sh(5)     -       , coefficient of x^5 term
+ -23.24091274  TwFAM2Sh(6)     -       , coefficient of x^6 term
+---------------------- TOWER SIDE-TO-SIDE MODE SHAPES --------------------------
+ 2.92545897    TwSSM1Sh(2)     - Mode 1, coefficient of x^2 term
+ -6.96533224   TwSSM1Sh(3)     -       , coefficient of x^3 term
+ 11.13330188   TwSSM1Sh(4)     -       , coefficient of x^4 term
+ -8.60965487   TwSSM1Sh(5)     -       , coefficient of x^5 term
+ 2.51622627    TwSSM1Sh(6)     -       , coefficient of x^6 term
+ -11.97687111  TwSSM2Sh(2)     - Mode 2, coefficient of x^2 term
+ 44.14359726   TwSSM2Sh(3)     -       , coefficient of x^3 term
+ -74.20301514  TwSSM2Sh(4)     -       , coefficient of x^4 term
+ 66.26618290   TwSSM2Sh(5)     -       , coefficient of x^5 term
+ -23.22989391  TwSSM2Sh(6)     -       , coefficient of x^6 term
+
+================================================================================
+12345678901234567890123456789012345678901234567890123456789012345678901234567890
+        10        20        30        40        50        60        70        80
