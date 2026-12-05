@@ -6,8 +6,8 @@ Optimus Renova 82m v4.2 - True Multi-Material Composite Laminate
 0.750000       BldFlDmp(2)     - Blade flap mode #2 structural damping in percent of critical (%)
 0.650000       BldEdDmp(1)     - Blade edge mode #1 structural damping in percent of critical (%)
 ---------------------- BLADE ADJUSTMENT FACTORS ------------------------------
-1.000000      FlStTunr(1)     - Blade flapwise modal stiffness tuner, 1st mode (-)
-1.000000      FlStTunr(2)     - Blade flapwise modal stiffness tuner, 2nd mode (-)
+1.000000       FlStTunr(1)     - Blade flapwise modal stiffness tuner, 1st mode (-)
+1.000000       FlStTunr(2)     - Blade flapwise modal stiffness tuner, 2nd mode (-)
 1.000000       AdjBlMs         - Factor to adjust blade mass density (-)
 1.000000       AdjFlSt         - Factor to adjust blade flap stiffness (-)
 1.000000       AdjEdSt         - Factor to adjust blade edge stiffness (-)
@@ -30,20 +30,21 @@ Optimus Renova 82m v4.2 - True Multi-Material Composite Laminate
   0.900000      0.350000        -3.4000         37.7510     1.661000E+07   1.052100E+08
   0.950000      0.350000        -4.2000         18.5200     3.220400E+06   2.853500E+07
   1.000000      0.350000        -6.5000          6.8087     2.875600E+05   3.370000E+06
+  
+  ---------------------- BLADE MODE SHAPES -------------------------------------
+   0.0418      BldFl1Sh(2)     - Flap mode 1, coeff of x^2
+   0.7912      BldFl1Sh(3)     -            , coeff of x^3
+  -0.6315      BldFl1Sh(4)     -            , coeff of x^4
+   1.1842      BldFl1Sh(5)     -            , coeff of x^5
+  -0.3857      BldFl1Sh(6)     -            , coeff of x^6
+  -0.4120      BldFl2Sh(2)     - Flap mode 2, coeff of x^2
+  -1.8450      BldFl2Sh(3)     -            , coeff of x^3
+  -2.1180      BldFl2Sh(4)     -            , coeff of x^4
+   9.4620      BldFl2Sh(5)     -            , coeff of x^5
+  -4.0870      BldFl2Sh(6)     -            , coeff of x^6
+   0.1125      BldEdgSh(2)     - Edge mode 1, coeff of x^2
+   1.1480      BldEdgSh(3)     -            , coeff of x^3
+  -1.2640      BldEdgSh(4)     -            , coeff of x^4
+   1.4920      BldEdgSh(5)     -            , coeff of x^5
+  -0.4885      BldEdgSh(6)     -            , coeff of x^6
 
----------------------- BLADE MODE SHAPES -------------------------------------
-   0.0622      BldFl1Sh(2)     - Flap mode 1, coeff of x^2
-   1.7254      BldFl1Sh(3)     -            , coeff of x^3
-  -3.2452      BldFl1Sh(4)     -            , coeff of x^4
-   4.7131      BldFl1Sh(5)     -            , coeff of x^5
-  -2.2555      BldFl1Sh(6)     -            , coeff of x^6
-  -0.5809      BldFl2Sh(2)     - Flap mode 2, coeff of x^2
-   1.2066      BldFl2Sh(3)     -            , coeff of x^3
- -15.5352      BldFl2Sh(4)     -            , coeff of x^4
-  29.7328      BldFl2Sh(5)     -            , coeff of x^5
- -13.8233      BldFl2Sh(6)     -            , coeff of x^6
-   0.3627      BldEdgSh(2)     - Edge mode 1, coeff of x^2
-   2.5337      BldEdgSh(3)     -            , coeff of x^3
-  -3.5772      BldEdgSh(4)     -            , coeff of x^4
-   2.3760      BldEdgSh(5)     -            , coeff of x^5
-  -0.6952      BldEdgSh(6)     -            , coeff of x^6
