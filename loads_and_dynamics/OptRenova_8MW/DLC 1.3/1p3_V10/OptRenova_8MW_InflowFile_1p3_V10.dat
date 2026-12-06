@@ -15,7 +15,7 @@ False                  VelInterpCubic - Use cubic interpolation for velocity in 
 115.0                  RefHt         - Reference height for horizontal wind speed      (m)
 0.2                    PLexp         - Power law exponent                              (-)
 ---------------------- PARAMETERS FOR UNIFORM WIND FILE ------------------------ [used only for WindType = 2]
-"..\Wind\EOG_V12.wnd"  Filename_Uni  - Filename of time series data for uniform wind field.      (-)
+"..\Wind\EOG_V10.wnd"  Filename_Uni  - Filename of time series data for uniform wind field.      (-)
 115.0                  RefHt_Uni     - Reference height for horizontal wind speed                (m)
 1.0                    RefLength     - Reference length for linear horizontal and vertical sheer (-)
 ---------------------- PARAMETERS FOR BINARY TURBSIM FULL-FIELD FILES ---------- [used only for WindType = 3]
