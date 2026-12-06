@@ -190,7 +190,6 @@ True                   TabDelim      - Use tab delimiters in text tabular output
 "TwHt2MLyt"                          - Bending moment about local Y at tower gage 2 (35.64 m)
 "TwHt2MLzt"                          - Torsional moment about local Z at tower gage 2 (35.64 m)
 
-
 END of input file (the word "END" must appear in the first 3 columns of this last OutList line)
 ================================================================================
 12345678901234567890123456789012345678901234567890123456789012345678901234567890
