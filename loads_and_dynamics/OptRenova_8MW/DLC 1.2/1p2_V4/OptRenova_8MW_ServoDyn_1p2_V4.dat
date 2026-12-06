@@ -45,7 +45,7 @@ True                   GenTiStp      - Method to stop  the generator {True: time
 99999.9                TEC_MR        - Magnetizing reactance (ohms) [used only when VSContrl=0 and GenModel=2]
 ---------------------- HIGH-SPEED SHAFT BRAKE ----------------------------------
 0                      HSSBrMode     - HSS brake model {0: none, 1: simple, 3: user-defined from routine UserHSSBr, 4: user-defined from Simulink/Labview, 5: user-defined from Bladed-style DLL} (switch)
-300.0                  THSSBrDp      - Time to initiate deployment of the HSS brake (s)
+99999.9                  THSSBrDp      - Time to initiate deployment of the HSS brake (s)
 99999.9                HSSBrDT       - Time for HSS-brake to reach full deployment once initiated (sec) [used only when HSSBrMode=1]
 8000000.0              HSSBrTqF      - Fully deployed HSS-brake torque (N-m)
 ---------------------- NACELLE-YAW CONTROL -------------------------------------

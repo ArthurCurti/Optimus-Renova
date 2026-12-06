@@ -177,6 +177,19 @@ True                   TabDelim      - Use tab delimiters in text tabular output
 "TwrBsMxt"                           - Side-to-side bending, fore-aft bending, and yaw moments at the base of the tower (mudline)
 "TwrBsMyt"                           - Side-to-side bending, fore-aft bending, and yaw moments at the base of the tower (mudline)
 "TwrBsMzt"                           - Side-to-side bending, fore-aft bending, and yaw moments at the base of the tower (mudline)
+"TwHt1FLxt"                          - Fore-aft shear force at tower gage 1 (25.45 m)
+"TwHt1FLyt"                          - Side-to-side shear force at tower gage 1 (25.45 m)
+"TwHt1FLzt"                          - Axial force at tower gage 1 (25.45 m)
+"TwHt1MLxt"                          - Bending moment about local X at tower gage 1 (25.45 m)
+"TwHt1MLyt"                          - Bending moment about local Y at tower gage 1 (25.45 m)
+"TwHt1MLzt"                          - Torsional moment about local Z at tower gage 1 (25.45 m)
+"TwHt2FLxt"                          - Fore-aft shear force at tower gage 2 (35.64 m)
+"TwHt2FLyt"                          - Side-to-side shear force at tower gage 2 (35.64 m)
+"TwHt2FLzt"                          - Axial force at tower gage 2 (35.64 m)
+"TwHt2MLxt"                          - Bending moment about local X at tower gage 2 (35.64 m)
+"TwHt2MLyt"                          - Bending moment about local Y at tower gage 2 (35.64 m)
+"TwHt2MLzt"                          - Torsional moment about local Z at tower gage 2 (35.64 m)
+
 
 END of input file (the word "END" must appear in the first 3 columns of this last OutList line)
 ================================================================================

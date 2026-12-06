@@ -127,8 +127,8 @@ True                   TabDelim      - Use tab delimiters in text tabular output
 "ES10.3E2"             OutFmt        - Format used for text tabular output (except time).  Resulting field should be 10 characters. (quoted string) (currently unused)
 0.0                    TStart        - Time to begin tabular output (s) (currently unused)
 1                      DecFact       - Decimation factor for tabular output {1: output every time step} (-) (currently unused)
-0                      NTwGages      - Number of tower nodes that have strain gages for output [0 to 9] (-)
-0                      TwrGagNd      - List of tower nodes that have strain gages [1 to TwrNodes] (-) [unused if NTwGages=0]
+2                         NTwGages      - Number of tower nodes that have strain gages for output [0 to 9] (-)
+3, 4                      TwrGagNd      - List of tower nodes that have strain gages [1 to TwrNodes] (-) [unused if NTwGages=0]
 0                      NBlGages      - Number of blade nodes that have strain gages for output [0 to 9] (-)
 1                      BldGagNd      - List of blade nodes that have strain gages [1 to BldNodes] (-) [unused if NBlGages=0]
                        OutList       - The next line(s) contains a list of output parameters.  See OutListParameters.xlsx for a listing of available output channels, (-)
@@ -177,6 +177,19 @@ True                   TabDelim      - Use tab delimiters in text tabular output
 "TwrBsMxt"                           - Side-to-side bending, fore-aft bending, and yaw moments at the base of the tower (mudline)
 "TwrBsMyt"                           - Side-to-side bending, fore-aft bending, and yaw moments at the base of the tower (mudline)
 "TwrBsMzt"                           - Side-to-side bending, fore-aft bending, and yaw moments at the base of the tower (mudline)
+"TwHt1FLxt"                          - Fore-aft shear force at tower gage 1 (25.45 m)
+"TwHt1FLyt"                          - Side-to-side shear force at tower gage 1 (25.45 m)
+"TwHt1FLzt"                          - Axial force at tower gage 1 (25.45 m)
+"TwHt1MLxt"                          - Bending moment about local X at tower gage 1 (25.45 m)
+"TwHt1MLyt"                          - Bending moment about local Y at tower gage 1 (25.45 m)
+"TwHt1MLzt"                          - Torsional moment about local Z at tower gage 1 (25.45 m)
+"TwHt2FLxt"                          - Fore-aft shear force at tower gage 2 (35.64 m)
+"TwHt2FLyt"                          - Side-to-side shear force at tower gage 2 (35.64 m)
+"TwHt2FLzt"                          - Axial force at tower gage 2 (35.64 m)
+"TwHt2MLxt"                          - Bending moment about local X at tower gage 2 (35.64 m)
+"TwHt2MLyt"                          - Bending moment about local Y at tower gage 2 (35.64 m)
+"TwHt2MLzt"                          - Torsional moment about local Z at tower gage 2 (35.64 m)
+
 
 END of input file (the word "END" must appear in the first 3 columns of this last OutList line)
 ================================================================================
