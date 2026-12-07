@@ -102,16 +102,10 @@ ChartName         YLabel                                  Type       #Chans     
 -----  Input Files  ------------------------------------------------------------
 1		  FileFormat        Flag determining input file format.  1 = ascii, 2 = binary
 1         NumDLCs           The number of Design Load Cases
-11  1.35   1.1   1.0   1.0  0  "DLC1.3"         (NumDLCfiles, PSF1, PSF2, PSF3, PSF4, BinModel, DLC_Name)
-"Data\DLC1.3\OptRenova_8MW_1p3_V4.out"
-"Data\DLC1.3\OptRenova_8MW_1p3_V6.out"
-"Data\DLC1.3\OptRenova_8MW_1p3_V8.out"
-"Data\DLC1.3\OptRenova_8MW_1p3_V10.out"
-"Data\DLC1.3\OptRenova_8MW_1p3_V12.out"
-"Data\DLC1.3\OptRenova_8MW_1p3_V14.out"
-"Data\DLC1.3\OptRenova_8MW_1p3_V16.out"
-"Data\DLC1.3\OptRenova_8MW_1p3_V18.out"
-"Data\DLC1.3\OptRenova_8MW_1p3_V20.out"
-"Data\DLC1.3\OptRenova_8MW_1p3_V22.out"
-"Data\DLC1.3\OptRenova_8MW_1p3_V24.out"
+3  1.35   1.1   1.0   1.0  0  "DLC5.1"         (NumDLCfiles, PSF1, PSF2, PSF3, PSF4, BinModel, DLC_Name)
+"Data\DLC5.1\OptRenova_8MW_5p1_V8.out"
+"Data\DLC5.1\OptRenova_8MW_5p1_V12.out"
+"Data\DLC5.1\OptRenova_8MW_5p1_V25.out"
+
+
 ==EOF==                             DO NOT REMOVE OR CHANGE.  MUST COME JUST AFTER LAST LINE OF VALID INPUT.
