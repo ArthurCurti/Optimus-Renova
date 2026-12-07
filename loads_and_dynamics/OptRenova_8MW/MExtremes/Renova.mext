@@ -101,28 +101,17 @@ TableName           #Chans    ChanList                #InfoChans     InfoChanLis
 ChartName         YLabel                                  Type       #Chans        ChanList
 -----  Input Files  ------------------------------------------------------------
 1		  FileFormat        Flag determining input file format.  1 = ascii, 2 = binary
-3         NumDLCs           The number of Design Load Cases
-9  1.35   1.1   1.0   1.0  0  "DLC6.1"         (NumDLCfiles, PSF1, PSF2, PSF3, PSF4, BinModel, DLC_Name)
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S1_Y8_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S1_Y0_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S1_Y-8_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S2_Y8_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S2_Y0_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S2_Y-8_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S3_Y8_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S3_Y0_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S3_Y-8_IIA.out"
-18  1.35   1.1   1.0   1.0  0  "DLC6.2"         (NumDLCfiles, PSF1, PSF2, PSF3, PSF4, BinModel, DLC_Name)
-"Data\DLC6.1\OptRenova8MW_6p2_V42_S1_Y30_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p2_V42_S1_Y60_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p2_V42_S1_Y120_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p2_V42_S1_Y150_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p2_V42_S1_Y180_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p2_V42_S1_Y210_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p2_V42_S1_Y240_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p2_V42_S1_Y300_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p2_V42_S1_Y330_IIA.out"
-
-
-
+1         NumDLCs           The number of Design Load Cases
+11  1.35   1.1   1.0   1.0  0  "DLC1.3"         (NumDLCfiles, PSF1, PSF2, PSF3, PSF4, BinModel, DLC_Name)
+"Data\DLC1.3\OptRenova_8MW_1p3_V4.out"
+"Data\DLC1.3\OptRenova_8MW_1p3_V6.out"
+"Data\DLC1.3\OptRenova_8MW_1p3_V8.out"
+"Data\DLC1.3\OptRenova_8MW_1p3_V10.out"
+"Data\DLC1.3\OptRenova_8MW_1p3_V12.out"
+"Data\DLC1.3\OptRenova_8MW_1p3_V14.out"
+"Data\DLC1.3\OptRenova_8MW_1p3_V16.out"
+"Data\DLC1.3\OptRenova_8MW_1p3_V18.out"
+"Data\DLC1.3\OptRenova_8MW_1p3_V20.out"
+"Data\DLC1.3\OptRenova_8MW_1p3_V22.out"
+"Data\DLC1.3\OptRenova_8MW_1p3_V24.out"
 ==EOF==                             DO NOT REMOVE OR CHANGE.  MUST COME JUST AFTER LAST LINE OF VALID INPUT.
