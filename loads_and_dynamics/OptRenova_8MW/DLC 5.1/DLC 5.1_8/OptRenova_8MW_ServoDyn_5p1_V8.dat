@@ -6,9 +6,9 @@ default                DT            - Communication interval for controllers (s
 ---------------------- PITCH CONTROL -------------------------------------------
 5                      PCMode        - Pitch control mode {0: none, 3: user-defined from routine PitchCntrl, 4: user-defined from Simulink/Labview, 5: user-defined from Bladed-style DLL} (switch)
 0.0                    TPCOn         - Time to enable active pitch control (s) [unused when PCMode=0]
-300                    TPitManS(1)   - Time to start override pitch maneuver for blade 1 and end standard pitch control (s)
-300                    TPitManS(2)   - Time to start override pitch maneuver for blade 2 and end standard pitch control (s)
-300                    TPitManS(3)   - Time to start override pitch maneuver for blade 3 and end standard pitch control (s) [unused for 2 blades]
+250                    TPitManS(1)   - Time to start override pitch maneuver for blade 1 and end standard pitch control (s)
+250                    TPitManS(2)   - Time to start override pitch maneuver for blade 2 and end standard pitch control (s)
+250                    TPitManS(3)   - Time to start override pitch maneuver for blade 3 and end standard pitch control (s) [unused for 2 blades]
 10.0                   PitManRat(1)  - Pitch rate at which override pitch maneuver heads toward final pitch angle for blade 1 (deg/s)
 10.0                   PitManRat(2)  - Pitch rate at which override pitch maneuver heads toward final pitch angle for blade 2 (deg/s)
 10.0                   PitManRat(3)  - Pitch rate at which override pitch maneuver heads toward final pitch angle for blade 3 (deg/s) [unused for 2 blades]
@@ -23,7 +23,7 @@ True                   GenTiStr      - Method to start the generator {True: time
 True                   GenTiStp      - Method to stop  the generator {True: timed using TimGenOf, False: when generator power = 0} (flag)
 99999.9                SpdGenOn      - Generator speed to turn on the generator for a startup (HSS speed) (rpm) [used only when GenTiStr=False]
 0.0                    TimGenOn      - Time to turn on the generator for a startup (s) [used only when GenTiStr=True]
-300                    TimGenOf      - Time to turn off the generator (s) [used only when GenTiStp=True]
+260                    TimGenOf      - Time to turn off the generator (s) [used only when GenTiStp=True]
 ---------------------- SIMPLE VARIABLE-SPEED TORQUE CONTROL --------------------
 99999.9                VS_RtGnSp     - Rated generator speed for simple variable-speed generator control (HSS side) (rpm) [used only when VSContrl=1]
 99999.9                VS_RtTq       - Rated generator torque/constant generator torque in Region 3 for simple variable-speed generator control (HSS side) (N-m) [used only when VSContrl=1]
@@ -44,8 +44,8 @@ True                   GenTiStp      - Method to stop  the generator {True: time
 99999.9                TEC_RLR       - Rotor leakage reactance (ohms) [used only when VSContrl=0 and GenModel=2]
 99999.9                TEC_MR        - Magnetizing reactance (ohms) [used only when VSContrl=0 and GenModel=2]
 ---------------------- HIGH-SPEED SHAFT BRAKE ----------------------------------
-1                      HSSBrMode     - HSS brake model {0: none, 1: simple, 3: user-defined from routine UserHSSBr, 4: user-defined from Simulink/Labview, 5: user-defined from Bladed-style DLL} (switch)
-300.0                  THSSBrDp      - Time to initiate deployment of the HSS brake (s)
+5                      HSSBrMode     - HSS brake model {0: none, 1: simple, 3: user-defined from routine UserHSSBr, 4: user-defined from Simulink/Labview, 5: user-defined from Bladed-style DLL} (switch)
+250.0                  THSSBrDp      - Time to initiate deployment of the HSS brake (s)
 0.6                      HSSBrDT       - Time for HSS-brake to reach full deployment once initiated (sec) [used only when HSSBrMode=1]
 8000000.0              HSSBrTqF      - Fully deployed HSS-brake torque (N-m)
 ---------------------- NACELLE-YAW CONTROL -------------------------------------

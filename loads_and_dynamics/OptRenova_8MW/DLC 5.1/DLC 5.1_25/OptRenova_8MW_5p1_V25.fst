@@ -4,7 +4,7 @@ OPTIMUS Renova 8MW HS-Flenburg WS 2026/2027
 False                  Echo        - Echo input data to <RootName>.ech (flag)
 "FATAL"                AbortLevel  - Error level when simulation should abort (string) {"WARNING", "SEVERE", "FATAL"}
 660.0                  TMax        - Total run time (s)
-0.005                   DT          - Recommended module time step (s)
+0.04                   DT          - Recommended module time step (s)
 2                      InterpOrder - Interpolation order for input/output time history (-) {1=linear, 2=quadratic}
 1                      NumCrctn    - Number of correction iterations (-) {0=explicit calculation, i.e., no corrections}
 99999.9                DT_UJac     - Time between calls to get Jacobians (s)
@@ -47,8 +47,8 @@ False                  Echo        - Echo input data to <RootName>.ech (flag)
 False                  SumPrint    - Print summary data to "<RootName>.sum" (flag)
 10.0                   SttsTime    - Amount of time between screen status messages (s)
 99999.9                ChkptTime   - Amount of time between creating checkpoint files for potential restart (s)
-0.05                    DT_Out      - Time step for tabular output (s) (or "default")
-0                      TStart      - Time to begin tabular output (s)
+0.12                    DT_Out      - Time step for tabular output (s) (or "default")
+60                      TStart      - Time to begin tabular output (s)
 1                      OutFileFmt  - Format for tabular (time-marching) output file (switch) {1: text file [<RootName>.out], 2: binary file [<RootName>.outb], 3: both 1 and 2, 4: uncompressed binary [<RootName>.outb, 5: both 1 and 4}
 True                   TabDelim    - Use tab delimiters in text tabular output file? (flag) {uses spaces if false}
 "ES10.3E2"             OutFmt      - Format used for text tabular output, excluding the time channel.  Resulting field should be 10 characters. (quoted string)

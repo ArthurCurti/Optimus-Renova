@@ -1,7 +1,7 @@
 @ECHO OFF
 REM - Add FAST.exe directory to Windows search path
-	SET OpenFAST_Path=C:\Users\khali\Documents\GitHub\Optimus-Renova\loads_and_dynamics
-	REM C:\Users\khali\Documents\GitHub\Optimus-Renova\loads_and_dynamics
+	SET OpenFAST_Path=E:\Optimus-Renova\loads_and_dynamics
+	REM E:\Optimus-Renova\loads_and_dynamics\OptRenova_8MW
 	SET PATH=%PATH%;%OpenFAST_Path%;
 	SET Run_Name=OptRenova_8MW_5p1_V25
 REM - Call FAST ---------------------------------------------------------------------
