@@ -130,11 +130,11 @@ ChartName         YLabel                                  Type       #Chans     
 "Data\DLC5.1\OptRenova_8MW_5p1_V8.out"
 "Data\DLC5.1\OptRenova_8MW_5p1_V12.out"
 "Data\DLC5.1\OptRenova_8MW_5p1_V25.out"
-3  1.1   1.1   1.0   1.0   0 "DLC6.1"         (NumDLCfiles, PSF1, PSF2, PSF3, PSF4, BinModel, DLC_Name)
+3  1.35   1.1   1.0   1.0   0 "DLC6.1"         (NumDLCfiles, PSF1, PSF2, PSF3, PSF4, BinModel, DLC_Name)
 "Data\DLC6.1\OptRenova_8MW_6p1_Y8.out"
 "Data\DLC6.1\OptRenova_8MW_6p1_Y0.out"
 "Data\DLC6.1\OptRenova_8MW_6p1_Y-8.out"
-9  1.35   1.1   1.0   1.0  0  "DLC6.2"         (NumDLCfiles, PSF1, PSF2, PSF3, PSF4, BinModel, DLC_Name)
+9  1.1   1.1   1.0   1.0  0  "DLC6.2"         (NumDLCfiles, PSF1, PSF2, PSF3, PSF4, BinModel, DLC_Name)
 "Data\DLC6.2\OptRenova_8MW_6p2_Y30.out"
 "Data\DLC6.2\OptRenova_8MW_6p2_Y60.out"
 "Data\DLC6.2\OptRenova_8MW_6p2_Y120.out"

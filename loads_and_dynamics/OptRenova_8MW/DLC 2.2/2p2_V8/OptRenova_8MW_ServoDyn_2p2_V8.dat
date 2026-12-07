@@ -12,7 +12,7 @@ default                DT            - Communication interval for controllers (s
 2.0                   PitManRat(1)  - Pitch rate at which override pitch maneuver heads toward final pitch angle for blade 1 (deg/s)
 10.0                   PitManRat(2)  - Pitch rate at which override pitch maneuver heads toward final pitch angle for blade 2 (deg/s)
 10.0                   PitManRat(3)  - Pitch rate at which override pitch maneuver heads toward final pitch angle for blade 3 (deg/s) [unused for 2 blades]
-40.0                    BlPitchF(1)   - Blade 1 final pitch for pitch maneuvers (degrees)
+0.0                    BlPitchF(1)   - Blade 1 final pitch for pitch maneuvers (degrees)
 90.0                    BlPitchF(2)   - Blade 2 final pitch for pitch maneuvers (degrees)
 90.0                    BlPitchF(3)   - Blade 3 final pitch for pitch maneuvers (degrees) [unused for 2 blades]
 ---------------------- GENERATOR AND TORQUE CONTROL ----------------------------

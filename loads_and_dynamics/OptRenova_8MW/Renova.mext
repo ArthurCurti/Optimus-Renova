@@ -100,31 +100,51 @@ TableName           #Chans    ChanList                #InfoChans     InfoChanLis
 
 ChartName         YLabel                                  Type       #Chans        ChanList
 -----  Input Files  ------------------------------------------------------------
-2		  FileFormat        Flag determining input file format.  1 = ascii, 2 = binary
-2         NumDLCs           The number of Design Load Cases
-18  1.35   1.1   1.0   1.0  0  "DLC6.1"         (NumDLCfiles, PSF1, PSF2, PSF3, PSF4, BinModel, DLC_Name)
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S1_Y8_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S1_Y0_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S1_Y-8_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S2_Y8_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S2_Y0_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S2_Y-8_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S3_Y8_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S3_Y0_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S3_Y-8_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S4_Y8_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S4_Y0_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S4_Y-8_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S5_Y8_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S5_Y0_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S5_Y-8_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S6_Y8_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S6_Y0_IIA.out"
-"Data\DLC6.1\OptRenova8MW_6p1_V42_S6_Y-8_IIA.out"
-3   1.35   1.1   1.0   1.0  0  "DLC5.1"         (NumDLCfiles, PSF1, PSF2, PSF3, PSF4, BinModel, DLC_Name)
-"Data\DLC5.1\OptRenova8MW_5p1_V8_S1_Y0_IIA.out"
-"Data\DLC5.1\OptRenova8MW_5p1_V12_S1_Y0_IIA.out"
-"Data\DLC5.1\OptRenova8MW_5p1_V25_S1_Y0_IIA.out"
+5		  FileFormat        Flag determining input file format.  1 = ascii, 2 = binary
+5         NumDLCs           The number of Design Load Cases
+11  1.35   1.1   1.0   1.0  0  "DLC1.2"         (NumDLCfiles, PSF1, PSF2, PSF3, PSF4, BinModel, DLC_Name)
+"Data\DLC1.2\OptRenova_8MW_1p2_V4.out"
+"Data\DLC1.2\OptRenova_8MW_1p2_V6.out"
+"Data\DLC1.2\OptRenova_8MW_1p2_V8.out"
+"Data\DLC1.2\OptRenova_8MW_1p2_V10.out"
+"Data\DLC1.2\OptRenova_8MW_1p2_V12.out"
+"Data\DLC1.2\OptRenova_8MW_1p2_V14.out"
+"Data\DLC1.2\OptRenova_8MW_1p2_V16.out"
+"Data\DLC1.2\OptRenova_8MW_1p2_V18.out"
+"Data\DLC1.2\OptRenova_8MW_1p2_V20.out"
+"Data\DLC1.2\OptRenova_8MW_1p2_V22.out"
+"Data\DLC1.2\OptRenova_8MW_1p2_V24.out"
+11  1.35   1.1   1.0   1.0  0  "DLC1.3"         (NumDLCfiles, PSF1, PSF2, PSF3, PSF4, BinModel, DLC_Name)
+"Data\DLC1.3\OptRenova_8MW_1p3_V4.out"
+"Data\DLC1.3\OptRenova_8MW_1p3_V6.out"
+"Data\DLC1.3\OptRenova_8MW_1p3_V8.out"
+"Data\DLC1.3\OptRenova_8MW_1p3_V10.out"
+"Data\DLC1.3\OptRenova_8MW_1p3_V12.out"
+"Data\DLC1.3\OptRenova_8MW_1p3_V14.out"
+"Data\DLC1.3\OptRenova_8MW_1p3_V16.out"
+"Data\DLC1.3\OptRenova_8MW_1p3_V18.out"
+"Data\DLC1.3\OptRenova_8MW_1p3_V20.out"
+"Data\DLC1.3\OptRenova_8MW_1p3_V22.out"
+"Data\DLC1.3\OptRenova_8MW_1p3_V24.out"
+3  1.35   1.1   1.0   1.0  0  "DLC5.1"         (NumDLCfiles, PSF1, PSF2, PSF3, PSF4, BinModel, DLC_Name)
+"Data\DLC5.1\OptRenova_8MW_5p1_V8.out"
+"Data\DLC5.1\OptRenova_8MW_5p1_V12.out"
+"Data\DLC5.1\OptRenova_8MW_5p1_V25.out"
+3  1.35   1.1   1.0   1.0   0 "DLC6.1"         (NumDLCfiles, PSF1, PSF2, PSF3, PSF4, BinModel, DLC_Name)
+"Data\DLC6.1\OptRenova_8MW_6p1_Y8.out"
+"Data\DLC6.1\OptRenova_8MW_6p1_Y0.out"
+"Data\DLC6.1\OptRenova_8MW_6p1_Y-8.out"
+9  1.1   1.1   1.0   1.0  0  "DLC6.2"         (NumDLCfiles, PSF1, PSF2, PSF3, PSF4, BinModel, DLC_Name)
+"Data\DLC6.2\OptRenova_8MW_6p2_Y30.out"
+"Data\DLC6.2\OptRenova_8MW_6p2_Y60.out"
+"Data\DLC6.2\OptRenova_8MW_6p2_Y120.out"
+"Data\DLC6.2\OptRenova_8MW_6p2_Y150.out"
+"Data\DLC6.2\OptRenova_8MW_6p2_Y180.out"
+"Data\DLC6.2\OptRenova_8MW_6p2_Y210.out"
+"Data\DLC6.2\OptRenova_8MW_6p2_Y240.out"
+"Data\DLC6.2\OptRenova_8MW_6p2_Y300.out"
+"Data\DLC6.2\OptRenova_8MW_6p2_Y330.out"
+
 
 
 ==EOF==                             DO NOT REMOVE OR CHANGE.  MUST COME JUST AFTER LAST LINE OF VALID INPUT.
