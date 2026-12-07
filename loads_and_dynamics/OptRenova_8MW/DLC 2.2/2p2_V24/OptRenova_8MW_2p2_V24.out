@@ -1,8 +1,0 @@
-
-Predictions were generated on 06-Dec-2026 at 23:59:50 using OpenFAST, compiled on Jun 13 2025 at 13:19:07 as a 64-bit application using single precision at commit v4.0.5
- linked with  NWTC Subroutine Library; ElastoDyn; InflowWind; AeroDyn; ServoDyn
-
-Description from the FAST input file: OPTIMUS Renova 8MW HS-Flenburg WS 2026/2027
-
-Time	Wind1VelX	Wind1VelY	Wind1VelZ	BldPitch1	BldPitch2	BldPitch3	Azimuth	RotSpeed	RotTorq	RotPwr	HSSBrTq	TipClrnc1	TipClrnc2	TipClrnc3	TTDspFA	TTDspSS	RootFxb1	RootFyb1	RootFzb1	RootMxb1	RootMyb1	RootMzb1	RootFxc1	RootFyc1	RootMxc1	RootMyc1	LSShftFxa	LSShftFya	LSShftFza	LSShftMxa	LSSTipMya	LSSTipMza	LSShftFys	LSShftFzs	LSSTipMys	LSSTipMzs	YawBrFxp	YawBrFyp	YawBrFzp	YawBrMxp	YawBrMyp	YawBrMzp	TwrBsFxt	TwrBsFyt	TwrBsFzt	TwrBsMxt	TwrBsMyt	TwrBsMzt	TwHt1FLxt	TwHt1FLyt	TwHt1FLzt	TwHt1MLxt	TwHt1MLyt	TwHt1MLzt	TwHt2FLxt	TwHt2FLyt	TwHt2FLzt	TwHt2MLxt	TwHt2MLyt	TwHt2MLzt	RtFldCp	RtFldCq	RtFldCt	RtFldPwr	RtSpeed	RtTSR	GenPwr	GenTq
-(s)	(m/s)	(m/s)	(m/s)	(deg)	(deg)	(deg)	(deg)	(rpm)	(kN-m)	(kW)	(kN-m)	(m)	(m)	(m)	(m)	(m)	(kN)	(kN)	(kN)	(kN-m)	(kN-m)	(kN-m)	(kN)	(kN)	(kN-m)	(kN-m)	(kN)	(kN)	(kN)	(kN-m)	(kN-m)	(kN-m)	(kN)	(kN)	(kN-m)	(kN-m)	(kN)	(kN)	(kN)	(kN-m)	(kN-m)	(kN-m)	(kN)	(kN)	(kN)	(kN-m)	(kN-m)	(kN-m)	(kN)	(kN)	(kN)	(kN-m)	(kN-m)	(kN-m)	(kN)	(kN)	(kN)	(kN-m)	(kN-m)	(kN-m)	(-)	(-)	(-)	(W)	(rpm)	(-)	(kW)	(kN-m)
