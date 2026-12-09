@@ -100,8 +100,8 @@ TableName           #Chans    ChanList                #InfoChans     InfoChanLis
 
 ChartName         YLabel                                  Type       #Chans        ChanList
 -----  Input Files  ------------------------------------------------------------
-5		  FileFormat        Flag determining input file format.  1 = ascii, 2 = binary
-5         NumDLCs           The number of Design Load Cases
+6		  FileFormat        Flag determining input file format.  1 = ascii, 2 = binary
+6         NumDLCs           The number of Design Load Cases
 11  1.35   1.1   1.0   1.0  0  "DLC1.2"         (NumDLCfiles, PSF1, PSF2, PSF3, PSF4, BinModel, DLC_Name)
 "Data\DLC1.2\OptRenova_8MW_1p2_V4.out"
 "Data\DLC1.2\OptRenova_8MW_1p2_V6.out"
@@ -114,6 +114,16 @@ ChartName         YLabel                                  Type       #Chans     
 "Data\DLC1.2\OptRenova_8MW_1p2_V20.out"
 "Data\DLC1.2\OptRenova_8MW_1p2_V22.out"
 "Data\DLC1.2\OptRenova_8MW_1p2_V24.out"
+9  1.1   1.1   1.0   1.0  0  "DLC2.2"         (NumDLCfiles, PSF1, PSF2, PSF3, PSF4, BinModel, DLC_Name)
+"Data\DLC2.2\OptRenova_8MW_2p2_V4.out"
+"Data\DLC2.2\OptRenova_8MW_2p2_V6.out"
+"Data\DLC2.2\OptRenova_8MW_2p2_V8.out"
+"Data\DLC2.2\OptRenova_8MW_2p2_V12.out"
+"Data\DLC2.2\OptRenova_8MW_2p2_V14.out"
+"Data\DLC2.2\OptRenova_8MW_2p2_V16.out"
+"Data\DLC2.2\OptRenova_8MW_2p2_V18.out"
+"Data\DLC2.2\OptRenova_8MW_2p2_V22.out"
+"Data\DLC2.2\OptRenova_8MW_2p2_V24.out"
 11  1.35   1.1   1.0   1.0  0  "DLC1.3"         (NumDLCfiles, PSF1, PSF2, PSF3, PSF4, BinModel, DLC_Name)
 "Data\DLC1.3\OptRenova_8MW_1p3_V4.out"
 "Data\DLC1.3\OptRenova_8MW_1p3_V6.out"
