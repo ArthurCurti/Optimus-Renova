@@ -2,11 +2,11 @@
 !    - File written using ROSCO version 2.7.0 controller tuning logic on 06/02/23
 
 !------- DEBUG ------------------------------------------------------------
-0                   ! LoggingLevel		- {0: write no debug files, 1: write standard output .dbg-file, 2: LoggingLevel 1 + ROSCO LocalVars (.dbg2) 3: LoggingLevel 2 + complete avrSWAP-array (.dbg3)}
+1 ! LoggingLevel		- {0: write no debug files, 1: write standard output .dbg-file, 2: LoggingLevel 1 + ROSCO LocalVars (.dbg2) 3: LoggingLevel 2 + complete avrSWAP-array (.dbg3)}
 
 !------- CONTROLLER FLAGS -------------------------------------------------
 1                   ! F_LPFType			- {1: first-order low-pass filter, 2: second-order low-pass filter}, [rad/s] (currently filters generator speed and pitch control signals
-0                   ! F_NotchType		- Notch on the measured generator speed and/or tower fore-aft motion (for floating) {0: disable, 1: generator speed, 2: tower-top fore-aft motion, 3: generator speed and tower-top fore-aft motion}
+1 ! F_NotchType		- Notch on the measured generator speed and/or tower fore-aft motion (for floating) {0: disable, 1: generator speed, 2: tower-top fore-aft motion, 3: generator speed and tower-top fore-aft motion}
 0                   ! IPC_ControlMode	- Turn Individual Pitch Control (IPC) for fatigue load reductions (pitch contribution) {0: off, 1: 1P reductions, 2: 1P+2P reductions}
 0 ! VS_ControlMode	- Generator torque control mode in above rated conditions {0: constant torque, 1: constant power, 2: TSR tracking PI control with constant torque, 3: TSR tracking PI control with constant power}
 1                   ! PC_ControlMode    - Blade pitch control mode {0: No pitch, fix to fine pitch, 1: active PI blade pitch control}
@@ -16,7 +16,7 @@
 0 ! PS_Mode           - Pitch saturation mode {0: no pitch saturation, 1: implement pitch saturation}
 0                   ! SD_Mode           - Shutdown mode {0: no shutdown procedure, 1: pitch to max pitch at shutdown}
 0                   ! Fl_Mode           - Floating specific feedback mode {0: no nacelle velocity feedback, 1: feed back translational velocity, 2: feed back rotational veloicty}
-0                   ! TD_Mode           - Tower damper mode {0: no tower damper, 1: feed back translational nacelle accelleration to pitch angle}
+0 ! TD_Mode           - Tower damper mode {0: no tower damper, 1: feed back translational nacelle accelleration to pitch angle}
 0                   ! Flp_Mode          - Flap control mode {0: no flap control, 1: steady state flap angle, 2: Proportional flap control, 2: Cyclic (1P) flap control}
 0                   ! OL_Mode           - Open loop control mode {0: no open loop control, 1: open loop control vs. time}
 2                   ! PA_Mode           - Pitch actuator mode {0 - not used, 1 - first order filter, 2 - second order filter}
@@ -25,10 +25,10 @@
 0                   ! ZMQ_Mode          - Fuse ZeroMQ interaface {0: unused, 1: Yaw Control}
 
 !------- FILTERS ----------------------------------------------------------
-1.05710             ! F_LPFCornerFreq	- Corner frequency (-3dB point) in the low-pass filters, [rad/s]
+1.884956 ! F_LPFCornerFreq	- Corner frequency (-3dB point) in the low-pass filters, [rad/s]
 0.00000             ! F_LPFDamping		- Damping coefficient {used only when F_FilterType = 2} [-]
-0.00000             ! F_NotchCornerFreq	- Natural frequency of the notch filter, [rad/s]
-0.000000  0.250000  ! F_NotchBetaNumDen	- Two notch damping values (numerator and denominator, resp) - determines the width and depth of the notch, [-]
+13.19469 ! F_NotchCornerFreq	- Natural frequency of the notch filter, [rad/s]
+0.030000  0.600000 ! F_NotchBetaNumDen	- Two notch damping values (numerator and denominator, resp) - determines the width and depth of the notch, [-]
 0.62830             ! F_SSCornerFreq    - Corner frequency (-3dB point) in the first order low pass filter for the setpoint smoother, [rad/s].
 0.20944             ! F_WECornerFreq    - Corner frequency (-3dB point) in the first order low pass filter for the wind speed estimate [rad/s].
 0.17952             ! F_YawErr          - Low pass filter corner frequency for yaw controller [rad/s].
@@ -39,8 +39,8 @@
 !------- BLADE PITCH CONTROL ----------------------------------------------
 30                  ! PC_GS_n			- Amount of gain-scheduling table entries
 0.026180 0.073898 0.103469 0.126023 0.146132 0.165116 0.181788 0.196378 0.210561 0.224572 0.238193 0.251435 0.264290 0.276763 0.288852 0.300458 0.311807 0.323338 0.334820 0.345820 0.356429 0.366601 0.376353 0.386153 0.396084 0.405634 0.414640 0.423561 0.432565 0.441568 ! PC_GS_angles	    - Gain-schedule table: pitch angles [rad].
--0.008226 -0.006388 -0.005611 -0.005134 -0.004773 -0.004476 -0.004244 -0.004059 -0.003895 -0.003745 -0.003610 -0.003488 -0.003377 -0.003276 -0.003183 -0.003099 -0.003021 -0.002946 -0.002875 -0.002810 -0.002750 -0.002694 -0.002643 -0.002594 -0.002546 -0.002501 -0.002461 -0.002422 -0.002384 -0.002347 ! PC_GS_KP		- Gain-schedule table: pitch controller kp gains [s].
--0.001281 -0.000994 -0.000873 -0.000799 -0.000743 -0.000697 -0.000661 -0.000632 -0.000606 -0.000583 -0.000562 -0.000543 -0.000526 -0.000510 -0.000496 -0.000482 -0.000470 -0.000459 -0.000448 -0.000437 -0.000428 -0.000419 -0.000411 -0.000404 -0.000396 -0.000389 -0.000383 -0.000377 -0.000371 -0.000365 ! PC_GS_KI		- Gain-schedule table: pitch controller ki gains [-].
+-0.007514 -0.005289 -0.004469 -0.003997 -0.003652 -0.003378 -0.003168 -0.003005 -0.002862 -0.002734 -0.002619 -0.002517 -0.002425 -0.002342 -0.002266 -0.002199 -0.002136 -0.002076 -0.002020 -0.001968 -0.001921 -0.001878 -0.001839 -0.001801 -0.001764 -0.001729 -0.001698 -0.001669 -0.001640 -0.001612 ! PC_GS_KP		- Gain-schedule table: pitch controller kp gains [s].
+-0.001170 -0.000823 -0.000696 -0.000622 -0.000569 -0.000526 -0.000493 -0.000468 -0.000446 -0.000426 -0.000408 -0.000392 -0.000377 -0.000365 -0.000353 -0.000342 -0.000333 -0.000323 -0.000314 -0.000306 -0.000299 -0.000292 -0.000286 -0.000280 -0.000275 -0.000269 -0.000264 -0.000260 -0.000255 -0.000251 ! PC_GS_KI		- Gain-schedule table: pitch controller ki gains [-].
 0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000                ! PC_GS_KD			- Gain-schedule table: pitch controller kd gains
 0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000  0.000000                ! PC_GS_TF			- Gain-schedule table: pitch controller tf gains (derivative filter)
 1.570000000000      ! PC_MaxPit			- Maximum physical pitch limit, [rad].
@@ -104,9 +104,9 @@
 0.00000             ! Y_IPC_KI			- Yaw-by-IPC integral controller gain Ki
 
 !------- TOWER FORE-AFT DAMPING -------------------------------------------
--1.00000            ! FA_KI				- Integral gain for the fore-aft tower damper controller [rad s/m]
-0.0                 ! FA_HPFCornerFreq	- Corner frequency (-3dB point) in the high-pass filter on the fore-aft acceleration signal [rad/s]
-0.0                 ! FA_IntSat			- Integrator saturation (maximum signal amplitude contribution to pitch from FA damper), [rad]
+0.00000 ! FA_KI				- Integral gain for the fore-aft tower damper controller [rad s/m]
+0.20000 ! FA_HPFCornerFreq	- Corner frequency (-3dB point) in the high-pass filter on the fore-aft acceleration signal [rad/s]
+0.08727 ! FA_IntSat			- Integrator saturation (maximum signal amplitude contribution to pitch from FA damper), [rad]
 
 !------- MINIMUM PITCH SATURATION -------------------------------------------
 60                  ! PS_BldPitchMin_N  - Number of values in minimum blade pitch lookup table (should equal number of values in PS_WindSpeeds and PS_BldPitchMin)
